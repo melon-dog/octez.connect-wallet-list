@@ -90,7 +90,8 @@
       "supportedInteractionStandards": ["wallet_connect"],
       "links": {
         "mainnet": "https://wallet.kukai.app",
-        "shadownet": "https://shadownet.kukai.app"
+        "shadownet": "https://shadownet.kukai.app",
+        "tezosx-previewnet": "https://previewnet.kukai.app"
       }
     },
     {
