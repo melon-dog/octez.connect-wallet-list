@@ -1,6 +1,6 @@
 {
-  "version": "1.0.4",
-  "updated": "2026-10-13T11:21:25.102Z",
+  "version": "1.0.5",
+  "updated": "2026-12-02T11:08:13.559Z",
   "extensionList": [
     {
       "key": "temple_chrome",
@@ -92,7 +92,8 @@
       ],
       "links": {
         "mainnet": "https://wallet.kukai.app",
-        "shadownet": "https://shadownet.kukai.app"
+        "shadownet": "https://shadownet.kukai.app",
+        "tezosx-previewnet": "https://previewnet.kukai.app"
       }
     },
     {
